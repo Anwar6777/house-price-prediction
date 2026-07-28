@@ -258,9 +258,7 @@ This project demonstrates practical experience in:
 
 MCA Student | Machine Learning & Data Analytics Enthusiast
 
-GitHub: *(Add your GitHub Profile Link)*
-
-LinkedIn: *(Add your LinkedIn Profile Link)*
+GitHub: (https://github.com/Anwar6777)
 
 ---
 
