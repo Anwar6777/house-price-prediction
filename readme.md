@@ -251,7 +251,9 @@ This project demonstrates practical experience in:
 - Regression Algorithms
 
 ---
+# 📝 Note: 
 
+This model was trained on the Ames Housing dataset and is intended for demonstration and educational purposes. Predictions for properties outside the original dataset's market, such as Indian properties, may not accurately represent local market prices.
 # 👨‍💻 Author
 
 **Anwar Ansari**
